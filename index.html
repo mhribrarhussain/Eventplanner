@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riphah Event Dashboard</title>
+    <link rel="stylesheet" href="style.css" >
+</head>
+<body>
+    <header>
+        <h1>Riphah Event Dashboard</h1>
+    </header>
+
+    <div class="container">
+        <div class="search-container">
+            <input 
+                type="text" 
+                class="search-bar" 
+                id="searchInput" 
+                placeholder="Search by Event Part or CR/GR Responsible..."
+                autocomplete="off"
+            >
+        </div>
+
+        <div class="table-wrapper">
+            <table id="eventTable">
+                <thead>
+                    <tr>
+                        <th>Event Part</th>
+                        <th>CR/GR Responsible</th>
+                        <th>Participants</th>
+                        <th>Time Slot</th>
+                        <th>Room/Location</th>
+                        <th>Resources Needed</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                </tbody>
+            </table>
+        </div>
+
+        <p class="hint">Click on Status to cycle through: Not Started → Ongoing → Completed</p>
+    </div>
+ <script src="script.js"></script>
+</body>
+</html>
